@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="584" viewBox="0 0 760 584">
+<rect width="760" height="584" fill="#050b1d"/>
+<text x="24" y="40" fill="#5b8cff" font-size="22" font-weight="bold">ARA 1212 · fill vs target by SKU (%)</text>
+<text x="24" y="84" fill="#f4f6fb" font-size="15">A1 Coffee</text><rect x="170" y="67" width="282" height="22" rx="7" fill="#5b8cff"/><text x="464" y="84" fill="#5b8cff" font-size="14">92%</text>
+<text x="24" y="124" fill="#f4f6fb" font-size="15">A2 Rice</text><rect x="170" y="107" width="138" height="22" rx="7" fill="#f59e0b"/><text x="320" y="124" fill="#5b8cff" font-size="14">45%</text>
+<text x="24" y="164" fill="#f4f6fb" font-size="15">A3 Olive oil</text><rect x="170" y="147" width="361" height="22" rx="7" fill="#5b8cff"/><text x="543" y="164" fill="#5b8cff" font-size="14">118%</text>
+<text x="24" y="204" fill="#f4f6fb" font-size="15">B1 Pasta</text><rect x="170" y="187" width="233" height="22" rx="7" fill="#5b8cff"/><text x="415" y="204" fill="#5b8cff" font-size="14">76%</text>
+<text x="24" y="244" fill="#f4f6fb" font-size="15">B2 Beans</text><rect x="170" y="227" width="95" height="22" rx="7" fill="#f43f5e"/><text x="277" y="244" fill="#5b8cff" font-size="14">31%</text>
+<text x="24" y="284" fill="#f4f6fb" font-size="15">B3 Sugar</text><rect x="170" y="267" width="309" height="22" rx="7" fill="#5b8cff"/><text x="491" y="284" fill="#5b8cff" font-size="14">101%</text>
+<text x="24" y="324" fill="#f4f6fb" font-size="15">C1 Flour</text><rect x="170" y="307" width="208" height="22" rx="7" fill="#f59e0b"/><text x="390" y="324" fill="#5b8cff" font-size="14">68%</text>
+<text x="24" y="364" fill="#f4f6fb" font-size="15">C2 Tea</text><rect x="170" y="347" width="444" height="22" rx="7" fill="#a855f7"/><text x="626" y="364" fill="#5b8cff" font-size="14">145%</text>
+<text x="24" y="404" fill="#f4f6fb" font-size="15">C3 Salt</text><rect x="170" y="387" width="269" height="22" rx="7" fill="#5b8cff"/><text x="451" y="404" fill="#5b8cff" font-size="14">88%</text>
+<text x="24" y="444" fill="#f4f6fb" font-size="15">D1 Cocoa</text><rect x="170" y="427" width="165" height="22" rx="7" fill="#f59e0b"/><text x="347" y="444" fill="#5b8cff" font-size="14">54%</text>
+<text x="24" y="484" fill="#f4f6fb" font-size="15">D2 Honey</text><rect x="170" y="467" width="297" height="22" rx="7" fill="#5b8cff"/><text x="479" y="484" fill="#5b8cff" font-size="14">97%</text>
+<text x="24" y="524" fill="#f4f6fb" font-size="15">D3 Nuts</text><rect x="170" y="507" width="79" height="22" rx="7" fill="#f43f5e"/><text x="261" y="524" fill="#5b8cff" font-size="14">26%</text>
+</svg>
