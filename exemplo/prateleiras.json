@@ -1,0 +1,124 @@
+{
+  "items": [
+    {
+      "sku": "A1",
+      "name": "A1 Coffee",
+      "shelf": "A",
+      "onHand": 460,
+      "target": 500,
+      "demandPerDay": 20,
+      "unitCost": 18.5,
+      "lastMoveDays": 1
+    },
+    {
+      "sku": "A2",
+      "name": "A2 Rice",
+      "shelf": "A",
+      "onHand": 180,
+      "target": 400,
+      "demandPerDay": 20,
+      "unitCost": 24,
+      "lastMoveDays": 2
+    },
+    {
+      "sku": "A3",
+      "name": "A3 Olive oil",
+      "shelf": "A",
+      "onHand": 354,
+      "target": 300,
+      "demandPerDay": 5,
+      "unitCost": 42,
+      "lastMoveDays": 6
+    },
+    {
+      "sku": "B1",
+      "name": "B1 Pasta",
+      "shelf": "B",
+      "onHand": 608,
+      "target": 800,
+      "demandPerDay": 40,
+      "unitCost": 6.2,
+      "lastMoveDays": 1
+    },
+    {
+      "sku": "B2",
+      "name": "B2 Beans",
+      "shelf": "B",
+      "onHand": 155,
+      "target": 500,
+      "demandPerDay": 30,
+      "unitCost": 9.8,
+      "lastMoveDays": 3
+    },
+    {
+      "sku": "B3",
+      "name": "B3 Sugar",
+      "shelf": "B",
+      "onHand": 606,
+      "target": 600,
+      "demandPerDay": 20,
+      "unitCost": 5.4,
+      "lastMoveDays": 4
+    },
+    {
+      "sku": "C1",
+      "name": "C1 Flour",
+      "shelf": "C",
+      "onHand": 272,
+      "target": 400,
+      "demandPerDay": 20,
+      "unitCost": 4.9,
+      "lastMoveDays": 5
+    },
+    {
+      "sku": "C2",
+      "name": "C2 Tea",
+      "shelf": "C",
+      "onHand": 435,
+      "target": 300,
+      "demandPerDay": 5,
+      "unitCost": 11,
+      "lastMoveDays": 40
+    },
+    {
+      "sku": "C3",
+      "name": "C3 Salt",
+      "shelf": "C",
+      "onHand": 352,
+      "target": 400,
+      "demandPerDay": 8,
+      "unitCost": 2.1,
+      "lastMoveDays": 9
+    },
+    {
+      "sku": "D1",
+      "name": "D1 Cocoa",
+      "shelf": "D",
+      "onHand": 108,
+      "target": 200,
+      "demandPerDay": 4,
+      "unitCost": 27,
+      "lastMoveDays": 120
+    },
+    {
+      "sku": "D2",
+      "name": "D2 Honey",
+      "shelf": "D",
+      "onHand": 194,
+      "target": 200,
+      "demandPerDay": 6,
+      "unitCost": 15,
+      "lastMoveDays": 7
+    },
+    {
+      "sku": "D3",
+      "name": "D3 Nuts",
+      "shelf": "D",
+      "onHand": 52,
+      "target": 200,
+      "demandPerDay": 7,
+      "unitCost": 31,
+      "lastMoveDays": 150
+    }
+  ]
+}
